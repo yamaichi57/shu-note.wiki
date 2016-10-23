@@ -92,3 +92,13 @@ code format => shift + alt + f
 再起動でダメなら、~/.bashrc または ~/.bash_profileに下記のようにフルパスで記載する必要があるかも!?(その際は、再起動忘れずに。)
 export PATH=$PATH:/Users/xxx/.nodebrew/current/bin
 
+###デバック実行
+tasks.jsonというファイルを作成する
+<pre>
+(command + shift + p)
+</pre>
+設定については、argsをtsファイルにする必要あり!?
+####実行
+<pre>
+command + shift + b
+</pre>

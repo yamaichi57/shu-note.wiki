@@ -35,6 +35,7 @@ $ source ~/.bashrc
 nodeのversion確認
 https://nodejs.org/en/blog/release/でLTSの最新Versionを確認しとく。
 LTSは、長期サポート
+追記:「nodebrew install-binary latest」だけで良いみたい。
 $ nodebrew ls-remote
 $ nodebrew install-binary v6.9.1
 Fetching: https://nodejs.org/dist/v6.9.1/node-v6.9.1-darwin-x64.tar.gz

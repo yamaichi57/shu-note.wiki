@@ -88,4 +88,7 @@ Version 2.0.3
 https://code.visualstudio.com/docs/?dv=osx
 ###ショートカット
 code format => shift + alt + f
+## デバック実行で動かない時、再起動してみる(当初、nodeのパスが見つからないというエラーになった)
+再起動でダメなら、~/.bashrc または ~/.bash_profileに下記のようにフルパスで記載する必要があるかも!?(その際は、再起動忘れずに。)
+export PATH=$PATH:/Users/xxx/.nodebrew/current/bin
 

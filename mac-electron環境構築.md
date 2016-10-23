@@ -3,7 +3,7 @@ nodeblewインストール
 node.js構築
 typescriptインストール
 
-□ nodeblewインストール
+##nodeblewインストール
 *nodeblewはnodeのバージョン管理ツール
 <pre>
 $ curl -L git.io/nodebrew | perl - setup
@@ -30,7 +30,7 @@ export PATH=$PATH:$HOME/.nodebrew/current/bin
 $ source ~/.bashrc
 </pre>
 
-nodeのインストール
+##nodeのインストール
 <pre>
 nodeのversion確認
 https://nodejs.org/en/blog/release/でLTSの最新Versionを確認しとく。
@@ -54,7 +54,7 @@ $ npm -v
 
 </pre>
 
-typescriptインストール
+##typescriptインストール
 <pre>
 $ npm info typescript
  

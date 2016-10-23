@@ -53,3 +53,25 @@ $ npm -v
 3.10.8
 
 </pre>
+
+typescriptインストール
+<pre>
+$ npm info typescript
+ 
+{ name: 'typescript',
+  description: 'TypeScript is a language for application scale JavaScript development',
+  'dist-tags': 
+   { latest: '2.0.3',
+     next: '2.1.0-dev.20161023',
+     beta: '2.0.0',
+     rc: '2.0.2',
+     insiders: '2.0.6-insiders.20161017' },
+</pre>
+
+<pre>
+$ npm install -g typescript@2.0.3
+/Users/shu/.nodebrew/node/v6.9.1/bin/tsserver -> /Users/shu/.nodebrew/node/v6.9.1/lib/node_modules/typescript/bin/tsserver
+/Users/shu/.nodebrew/node/v6.9.1/bin/tsc -> /Users/shu/.nodebrew/node/v6.9.1/lib/node_modules/typescript/bin/tsc
+/Users/shu/.nodebrew/node/v6.9.1/lib
+└── typescript@2.0.3 
+</pre>

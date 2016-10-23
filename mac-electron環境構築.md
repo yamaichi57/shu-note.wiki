@@ -5,7 +5,7 @@ typescriptインストール
 
 □ nodeblewインストール
 *nodeblewはnodeのバージョン管理ツール
-
+<pre>
 $ curl -L git.io/nodebrew | perl - setup
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
@@ -21,6 +21,11 @@ Export a path to nodebrew:
 
 export PATH=$HOME/.nodebrew/current/bin:$PATH
 ========================================
-
-vi ~/.bashrc 追記
+</pre>
+vi ~/.bashrcへ追記
+<pre>
 export PATH=$PATH:$HOME/.nodebrew/current/bin
+</pre>
+<pre>
+$ source ~/.bashrc
+</pre>

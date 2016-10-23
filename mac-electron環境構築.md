@@ -41,4 +41,15 @@ Fetching: https://nodejs.org/dist/v6.9.1/node-v6.9.1-darwin-x64.tar.gz
 ######################################################################## 100.0%
 Installed successfully
 
+$ nodebrew ls
+v6.9.1
+current: none
+
+$ nodebrew use v6.9.1
+use v6.9.1
+$ node -v
+v6.9.1
+$ npm -v
+3.10.8
+
 </pre>

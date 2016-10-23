@@ -98,7 +98,16 @@ tasks.jsonというファイルを作成する
 (command + shift + p)
 </pre>
 設定については、argsをtsファイルにする必要あり!?
-####実行
+####コンパイル
 <pre>
 command + shift + b
+</pre>
+####実行
+デバック実行マーク
+
+##Electronとの連携開発
+<pre>
+$ electron --debug ./
+VS Codeの起動
+Attachを選択して起動する
 </pre>

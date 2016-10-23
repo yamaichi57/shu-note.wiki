@@ -75,3 +75,10 @@ $ npm install -g typescript@2.0.3
 /Users/shu/.nodebrew/node/v6.9.1/lib
 └── typescript@2.0.3 
 </pre>
+
+確認
+<pre>
+$ tsc --version
+Version 2.0.3
+</pre>
+

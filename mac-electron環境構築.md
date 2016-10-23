@@ -29,3 +29,16 @@ export PATH=$PATH:$HOME/.nodebrew/current/bin
 <pre>
 $ source ~/.bashrc
 </pre>
+
+nodeのインストール
+<pre>
+nodeのversion確認
+https://nodejs.org/en/blog/release/でLTSの最新Versionを確認しとく。
+LTSは、長期サポート
+$ nodebrew ls-remote
+$ nodebrew install-binary v6.9.1
+Fetching: https://nodejs.org/dist/v6.9.1/node-v6.9.1-darwin-x64.tar.gz
+######################################################################## 100.0%
+Installed successfully
+
+</pre>

@@ -1,6 +1,6 @@
 mac electron環境構築 
 nodeblewインストール
-node.js構築
+node.jsインストール
 typescriptインストール
 
 ##nodeblewインストール
@@ -81,4 +81,10 @@ $ npm install -g typescript@2.0.3
 $ tsc --version
 Version 2.0.3
 </pre>
+
+
+##IDE
+https://code.visualstudio.com/docs/?dv=osx
+###ショートカット
+code format => shift + alt + f
 

@@ -1,0 +1,26 @@
+mac electron環境構築 
+nodeblewインストール
+node.js構築
+typescriptインストール
+
+□ nodeblewインストール
+*nodeblewはnodeのバージョン管理ツール
+
+$ curl -L git.io/nodebrew | perl - setup
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+100 24340  100 24340    0     0   7404      0  0:00:03  0:00:03 --:--:--  7404
+Fetching nodebrew...
+Installed nodebrew in $HOME/.nodebrew
+
+========================================
+Export a path to nodebrew:
+
+export PATH=$HOME/.nodebrew/current/bin:$PATH
+========================================
+
+vi ~/.bashrc 追記
+export PATH=$PATH:$HOME/.nodebrew/current/bin

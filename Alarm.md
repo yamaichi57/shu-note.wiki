@@ -35,12 +35,11 @@
 
 **6,7系〜setAlarmClock**
 * バッテリーは消費するが、Doze下でも発火する
-* 分秒に厳しい仕様の場合は、こちらしかないかな。
+* 分秒に厳しい仕様の場合は、こちらしかないかな。  
 **6,7系〜setAndAllowWhileIdle**
 ・setAndAllowWhileIdle(時間が正確ではない)(setのDoze対応版)
 * 9分に1回の制限
-* 10秒間の実行制限
-
+* 10秒間の実行制限  
 **6,7系〜setExactAndAllowWhileIdle(setExactのDoze対応版)**
 * 9分に1回の制限
 * 10秒間の実行制限

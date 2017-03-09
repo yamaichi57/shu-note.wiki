@@ -23,34 +23,43 @@
     ※深いDoze条件下でも、いきなりいかない。浅いDozeになってから深いDozeモードになっていく。
 
 ## 詳細
-**4系〜set, repeating**
-    * 数秒遅れることがある(12:00ジャストなどは厳しい)
-**4系〜setExact**
-    * ほぼほぼに受け取れます。1秒以内のずれはある！？
+**4系〜set, repeating**   
+* 数秒遅れることがある(12:00ジャストなどは厳しい)   
+**4系〜setExact**   
+* ほぼほぼに受け取れます。1秒以内のずれはある！？
 (12:00-12:01)  
 
-**5系〜set, setExact, repeating(使えないかも。後で調べる)**
+**5系〜set, setExact, repeating(使えないかも。後で調べる)**    
 
-**6,7系〜setAlarmClock**
-   * バッテリーは消費するが、Doze下でも発火する
+**6,7系〜setAlarmClock**   
+   * バッテリーは消費するが、Doze下でも発火する    
    * 分秒に厳しい仕様の場合は、こちらしかないかな。  
 
-**6,7系〜setAndAllowWhileIdle(時間が正確ではない)(setのDoze対応版)**
-   * 9分に1回の制限
-   * 10秒間の実行制限  
+**6,7系〜setAndAllowWhileIdle(時間が正確ではない)(setのDoze対応版)**   
+* 9分に1回の制限   
+* 10秒間の実行制限  
 
 **6,7系〜setExactAndAllowWhileIdle(setExactのDoze対応版)**    
-* 9分に1回の制限
-* 10秒間の実行制限
+* 9分に1回の制限   
+* 10秒間の実行制限   
 ※set, setExactは、ver6以上ではもう使う場面ない!?
 
-Android 7.0 から Direct Bootは要注意
+**Android 7.0 から Direct Bootは要注意**    
 ->後ほど追記
 
-浅いDozeの場合
-ネットワークアクセスの停止
-SyncAdapter、Job Scheduler の停止
+### Doze中の制限
+#### 浅いDozeの場合    
+* ネットワークアクセスの停止    
+* SyncAdapter、Job Scheduler の停止      
 ※重要 浅いDoze中は AlarmManager が利用可能であるが、ネットワークは利用できない
-(ネットワークが利用できない) 但し、setAlarmClockは大丈夫。
+(ネットワークが利用できない)    
+但し、setAlarmClockは大丈夫。
+
+#### 深いDozeの場合 
+* 浅いDozeの制限すべて
+* Wake Lockの取得を無視
+* AlarmManagerを無視
+* GPSとWi-Fiのスキャンを停止
+* 深いDozeにあってはAlarmManagerも利用できなくなる
 
 DozeはAndroid M (API 23)で初めて登場し、Android N (API 24)で強化された。

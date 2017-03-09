@@ -25,14 +25,15 @@
 ※深いDoze条件下でも、いきなりいかない。浅いDozeになってから深いDozeモードになっていく。
 
 ## 詳細
-4系〜set, repeating
+**4系〜set, repeating**
 ->数秒遅れることがある(12:00ジャストなどは厳しい)
 setExact
 ->ほぼほぼに受け取れます。1秒以内のずれはある！？
-(12:00-12:01)
-5系〜set, setExact, repeating(使えないかも。後で調べる)
+(12:00-12:01)  
 
-6,7系〜set, setExact, setAlarmClock,setAndAllowWhileIdle,setExactAndAllowWhileIdle
+**5系〜set, setExact, repeating(使えないかも。後で調べる)**
+
+**6,7系〜set, setExact, setAlarmClock,setAndAllowWhileIdle,setExactAndAllowWhileIdle**
 ・setAlarmClock
 ->バッテリーは消費するが、Doze下でも発火する
 ->分秒に厳しい仕様の場合は、こちらしかないかな。

@@ -63,3 +63,6 @@
 * 深いDozeにあってはAlarmManagerも利用できなくなる
 
 DozeはAndroid M (API 23)で初めて登場し、Android N (API 24)で強化された。
+
+### まとめ
+今のところ、目覚ましなどの秒単位で正確にタスクを実行するには、setAlarmClockしかない。

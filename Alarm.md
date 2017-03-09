@@ -26,24 +26,26 @@
 
 ## 詳細
 **4系〜set, repeating**
-->数秒遅れることがある(12:00ジャストなどは厳しい)
-setExact
-->ほぼほぼに受け取れます。1秒以内のずれはある！？
+  * 数秒遅れることがある(12:00ジャストなどは厳しい)
+**4系〜setExact**
+  * ほぼほぼに受け取れます。1秒以内のずれはある！？
 (12:00-12:01)  
 
 **5系〜set, setExact, repeating(使えないかも。後で調べる)**
 
-**6,7系〜set, setExact, setAlarmClock,setAndAllowWhileIdle,setExactAndAllowWhileIdle**
-・setAlarmClock
-->バッテリーは消費するが、Doze下でも発火する
-->分秒に厳しい仕様の場合は、こちらしかないかな。
+**6,7系〜setAlarmClock**
+* バッテリーは消費するが、Doze下でも発火する
+* 分秒に厳しい仕様の場合は、こちらしかないかな。
+**6,7系〜setAndAllowWhileIdle**
 ・setAndAllowWhileIdle(時間が正確ではない)(setのDoze対応版)
-->9分に1回の制限
-->10秒間の実行制限
+* 9分に1回の制限
+* 10秒間の実行制限
 
-・setExactAndAllowWhileIdle(setExactのDoze対応版)
-->9分に1回の制限
-->10秒間の実行制限
+**6,7系〜setExactAndAllowWhileIdle(setExactのDoze対応版)**
+* 9分に1回の制限
+* 10秒間の実行制限
+
+※set, setExactは、ver6以上ではもう使う場面ない!?
 
 Android 7.0 から Direct Bootは要注意
 ->後ほど追記

@@ -22,6 +22,23 @@
     * API 23 時点のDozeと同じ    
     ※深いDoze条件下でも、いきなりいかない。浅いDozeになってから深いDozeモードになっていく。
 
+### Doze中の制限
+#### 浅いDozeの場合    
+* ネットワークアクセスの停止    
+* SyncAdapter、Job Scheduler の停止      
+※重要 浅いDoze中は AlarmManager が利用可能であるが、ネットワークは利用できない
+(ネットワークが利用できない)    
+但し、setAlarmClockは大丈夫。
+
+#### 深いDozeの場合 
+* 浅いDozeの制限すべて
+* Wake Lockの取得を無視
+* AlarmManagerを無視
+* GPSとWi-Fiのスキャンを停止
+* 深いDozeにあってはAlarmManagerも利用できなくなる
+
+DozeはAndroid M (API 23)で初めて登場し、Android N (API 24)で強化された。
+
 ## 詳細
 **4系〜set, repeating**   
 * 数秒遅れることがある(12:00ジャストなどは厳しい)    
@@ -48,22 +65,7 @@
 **Android 7.0 から Direct Bootは要注意**    
 ->後ほど追記
 
-### Doze中の制限
-#### 浅いDozeの場合    
-* ネットワークアクセスの停止    
-* SyncAdapter、Job Scheduler の停止      
-※重要 浅いDoze中は AlarmManager が利用可能であるが、ネットワークは利用できない
-(ネットワークが利用できない)    
-但し、setAlarmClockは大丈夫。
 
-#### 深いDozeの場合 
-* 浅いDozeの制限すべて
-* Wake Lockの取得を無視
-* AlarmManagerを無視
-* GPSとWi-Fiのスキャンを停止
-* 深いDozeにあってはAlarmManagerも利用できなくなる
-
-DozeはAndroid M (API 23)で初めて登場し、Android N (API 24)で強化された。
 
 ### まとめ
 今のところ、目覚ましなどのアプリのような秒単位で正確にタスクを実行するには、setAlarmClockしかない。
